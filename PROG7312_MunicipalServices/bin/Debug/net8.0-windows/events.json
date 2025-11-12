@@ -1,0 +1,74 @@
+[
+  {
+    "Id": "19b4e262-e0f3-477f-ae85-e8568edd54f1",
+    "Title": "Community Clean-Up",
+    "Category": "Community",
+    "Description": "Volunteers gather to clear litter from Park Street.",
+    "Date": "2025-10-18T00:00:00+02:00",
+    "Location": "Ward 3",
+    "Priority": 5
+  },
+  {
+    "Id": "cdd5cabc-c97e-4ed1-b0a2-223692eb96a1",
+    "Title": "Roadworks: Main Ave",
+    "Category": "Roads",
+    "Description": "Resurfacing work expected for 3 days.",
+    "Date": "2025-10-23T00:00:00+02:00",
+    "Location": "Main Ave, Ward 2",
+    "Priority": 2
+  },
+  {
+    "Id": "4f38524a-a5ba-417d-a436-98a7884a4c33",
+    "Title": "Library Story Hour",
+    "Category": "Culture",
+    "Description": "Children\u0027s story time at the central library.",
+    "Date": "2025-10-16T00:00:00+02:00",
+    "Location": "Central Library",
+    "Priority": 6
+  },
+  {
+    "Id": "d6107d15-809a-4288-8561-632eb089bc06",
+    "Title": "Community Fundraiser",
+    "Category": "Community",
+    "Description": "Fund-raiser to pool funds for community facilities",
+    "Date": "2025-10-22T00:00:00",
+    "Location": "Ward 30",
+    "Priority": 6
+  },
+  {
+    "Id": "9641e3e7-5bec-4e88-a806-250849955298",
+    "Title": "School Fun-Run",
+    "Category": "Education",
+    "Description": "School fun-run to raise funds for new school textbooks",
+    "Date": "2025-10-10T00:00:00",
+    "Location": "Umhlanga",
+    "Priority": 8
+  },
+  {
+    "Id": "051f7949-821e-40b6-a461-cb71a1fa9128",
+    "Title": "Budget Meeting",
+    "Category": "General",
+    "Description": "",
+    "Date": "2025-10-14T00:00:00+02:00",
+    "Location": "",
+    "Priority": 5
+  },
+  {
+    "Id": "8eb62222-4b1c-4708-a58a-9d677d6efcd5",
+    "Title": "Matric Extra Classes",
+    "Category": "Education",
+    "Description": "Free tuition classes for grade 12 learners\u0027 final exams prep",
+    "Date": "2025-10-18T00:00:00",
+    "Location": "Winelands Secondary School",
+    "Priority": 10
+  },
+  {
+    "Id": "4097ad14-19c8-4e26-bdb3-664b5572e6ee",
+    "Title": "Coummunity fund raiser",
+    "Category": "Community",
+    "Description": "funder raiser for children wioth disabilities",
+    "Date": "2025-11-12T00:00:00",
+    "Location": "Community  park",
+    "Priority": 3
+  }
+]
